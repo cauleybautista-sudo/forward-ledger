@@ -276,7 +276,7 @@
           "delta_h": -0.479,
           "delta_a": 0.42,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.04,
         "mu_stat": 1.52,
@@ -557,7 +557,7 @@
           "delta_h": -0.431,
           "delta_a": 0.249,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.88,
         "mu_stat": 1.91,
@@ -836,9 +836,9 @@
           "base_lam": 1.34,
           "base_mu": 0.76,
           "delta_h": 0.038,
-          "delta_a": -0.123,
+          "delta_a": -0.124,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.38,
         "mu_stat": 0.63,
@@ -1111,7 +1111,7 @@
           "delta_h": -0.426,
           "delta_a": 0.344,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.27,
         "mu_stat": 2.52,
@@ -1400,7 +1400,7 @@
           "delta_h": 0.093,
           "delta_a": -0.422,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 2.81,
         "mu_stat": 0.39,
@@ -1415,7 +1415,12 @@
         "close_odds_h": 1.256,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "London",
+          "temp_c": 5.8,
+          "precip_mm": 0.0,
+          "wind_kmh": 12.6
+        }
       }
     },
     {
@@ -1689,7 +1694,7 @@
           "delta_h": -0.274,
           "delta_a": 0.172,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.52,
         "mu_stat": 2.13,
@@ -1704,7 +1709,12 @@
         "close_odds_h": 12.0,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Prague",
+          "temp_c": 6.2,
+          "precip_mm": 0.1,
+          "wind_kmh": 9.4
+        }
       }
     },
     {
@@ -1713,36 +1723,38 @@
       "competition": "UEFA Nations League",
       "fixture": "Italy vs France",
       "selection": "NO PICK (PASS)",
-      "model_prob": 0.442,
-      "closing_odds": 2.26,
+      "model_prob": 0.439,
+      "closing_odds": 2.28,
       "implied_prob": 0.235,
       "edge": "0.0%",
       "status": "PENDING",
       "home_team": "Italy",
       "away_team": "France",
-      "p_h": 0.288,
-      "p_d": 0.27,
-      "p_a": 0.442,
-      "pred_score": "1-2",
-      "pred_score_prob": 0.092,
-      "pred_score_pct": 9.2,
-      "sec_score": "1-3",
-      "sec_score_prob": 0.047,
-      "sec_score_pct": 4.7,
-      "thi_score": "2-3",
-      "thi_score_prob": 0.029,
-      "thi_score_pct": 2.9,
+      "p_h": 0.286,
+      "p_d": 0.275,
+      "p_a": 0.439,
+      "pred_score": "1-1",
+      "pred_score_prob": 0.131,
+      "pred_score_pct": 13.1,
+      "sec_score": "1-2",
+      "sec_score_prob": 0.091,
+      "sec_score_pct": 9.1,
+      "thi_score": "2-1",
+      "thi_score_prob": 0.071,
+      "thi_score_pct": 7.1,
       "result_pick": {
         "market": "Match Result",
-        "pick": "Away Win",
-        "selection": "Away Win",
-        "prob": 0.442,
-        "odds": 1.83,
-        "edge": "-19.0%",
-        "edge_val": -19.0,
-        "composite_score": 0.22,
-        "is_pass": false,
+        "pick": "NO PICK (PASS)",
+        "selection": "NO PICK (PASS)",
+        "target_selection": "Away Win",
+        "prob": 0.439,
+        "odds": 1.833,
+        "edge": "-19.5%",
+        "edge_val": -19.5,
+        "composite_score": 0.0,
+        "is_pass": true,
         "quoted_market": true,
+        "reason": "High Entropy / Dead-Heat Toss-up",
         "status": "PENDING"
       },
       "goal_total_pick": {
@@ -1751,10 +1763,10 @@
         "pick": "NO PICK (PASS)",
         "selection": "NO PICK (PASS)",
         "target_selection": "Over 2.5",
-        "prob": 0.519,
+        "prob": 0.501,
         "odds": 1.69,
-        "edge": "-12.3%",
-        "edge_val": -12.3,
+        "edge": "-15.3%",
+        "edge_val": -15.3,
         "composite_score": 0.0,
         "is_pass": true,
         "quoted_market": true,
@@ -1766,8 +1778,8 @@
         "pick": "BTTS Yes",
         "selection": "BTTS Yes",
         "target_selection": null,
-        "prob": 0.557,
-        "odds": 1.8,
+        "prob": 0.544,
+        "odds": 1.84,
         "edge": "Fair Price",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -1782,8 +1794,8 @@
         "pick": "Corners Under 9.5",
         "selection": "Corners Under 9.5",
         "target_selection": null,
-        "prob": 0.557,
-        "odds": 1.8,
+        "prob": 0.559,
+        "odds": 1.79,
         "edge": "Fair Price",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -1951,11 +1963,11 @@
         }
       ],
       "real_goal_stats": {
-        "avgScoredH": 1.85,
+        "avgScoredH": 1.82,
         "avgConcededH": 0.88,
-        "avgScoredA": 2.1,
+        "avgScoredA": 2.07,
         "avgConcededA": 1.25,
-        "expectedXg": 2.76
+        "expectedXg": 2.68
       },
       "real_corner_stats": {
         "avgCornersH": 3.9,
@@ -1972,19 +1984,19 @@
         "af_fixture_id": null,
         "ml_engine": {
           "ml_active": true,
-          "base_lam": 1.45,
-          "base_mu": 1.44,
+          "base_lam": 1.36,
+          "base_mu": 1.36,
           "delta_h": -0.173,
           "delta_a": -0.178,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
-        "lam_stat": 1.27,
-        "mu_stat": 1.27,
+        "lam_stat": 1.19,
+        "mu_stat": 1.18,
         "lam_mkt": 1.16,
         "mu_mkt": 1.77,
-        "lam_final": 1.21,
-        "mu_final": 1.55,
+        "lam_final": 1.17,
+        "mu_final": 1.51,
         "mkt_p_h": 0.235,
         "mkt_p_d": 0.258,
         "mkt_p_a": 0.507,
@@ -1992,7 +2004,12 @@
         "close_odds_h": 3.95,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Milano",
+          "temp_c": 14.8,
+          "precip_mm": 1.8,
+          "wind_kmh": 32.1
+        }
       }
     },
     {
@@ -2266,7 +2283,7 @@
           "delta_h": -0.078,
           "delta_a": -0.205,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.8,
         "mu_stat": 0.42,
@@ -2561,7 +2578,7 @@
           "delta_h": 0.163,
           "delta_a": -0.193,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.51,
         "mu_stat": 1.07,
@@ -2576,12 +2593,7 @@
         "close_odds_h": 2.4,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Chisinau",
-          "temp_c": 13.7,
-          "precip_mm": 0.1,
-          "wind_kmh": 24.2
-        }
+        "weather": {}
       }
     },
     {
@@ -2866,7 +2878,7 @@
           "delta_h": -0.231,
           "delta_a": -0.108,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.93,
         "mu_stat": 0.5,
@@ -2881,12 +2893,7 @@
         "close_odds_h": 1.667,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Encamp",
-          "temp_c": 5.8,
-          "precip_mm": 0.0,
-          "wind_kmh": 1.8
-        }
+        "weather": {}
       }
     },
     {
@@ -3147,7 +3154,7 @@
           "delta_h": -0.448,
           "delta_a": 0.299,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.2,
         "mu_stat": 1.63,
@@ -3420,7 +3427,7 @@
           "delta_h": -0.461,
           "delta_a": 0.199,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.81,
         "mu_stat": 1.95,
@@ -3698,7 +3705,7 @@
           "delta_h": -0.415,
           "delta_a": 0.347,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.48,
         "mu_stat": 1.13,
@@ -3974,7 +3981,7 @@
           "delta_h": -0.711,
           "delta_a": 0.313,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.08,
         "mu_stat": 0.99,
@@ -3998,16 +4005,16 @@
       "competition": "UEFA Nations League",
       "fixture": "Serbia vs Germany",
       "selection": "Under 3.5",
-      "model_prob": 0.616,
+      "model_prob": 0.617,
       "closing_odds": 1.77,
       "implied_prob": 0.088,
-      "edge": "+9.0%",
+      "edge": "+9.1%",
       "status": "PENDING",
       "home_team": "Serbia",
       "away_team": "Germany",
-      "p_h": 0.105,
+      "p_h": 0.106,
       "p_d": 0.188,
-      "p_a": 0.707,
+      "p_a": 0.706,
       "pred_score": "0-2",
       "pred_score_prob": 0.117,
       "pred_score_pct": 11.7,
@@ -4021,10 +4028,10 @@
         "market": "Match Result",
         "pick": "Away Win",
         "selection": "Away Win",
-        "prob": 0.707,
+        "prob": 0.706,
         "odds": 1.21,
-        "edge": "-14.4%",
-        "edge_val": -14.4,
+        "edge": "-14.5%",
+        "edge_val": -14.5,
         "composite_score": 0.35,
         "is_pass": false,
         "quoted_market": true,
@@ -4036,11 +4043,11 @@
         "pick": "Under 3.5",
         "selection": "Under 3.5",
         "target_selection": null,
-        "prob": 0.616,
+        "prob": 0.617,
         "odds": 1.77,
-        "edge": "+9.0%",
-        "edge_val": 9.0,
-        "composite_score": 5.54,
+        "edge": "+9.1%",
+        "edge_val": 9.1,
+        "composite_score": 5.61,
         "is_pass": false,
         "quoted_market": true,
         "reason": null,
@@ -4084,11 +4091,11 @@
         "pick": "Under 3.5",
         "selection": "Under 3.5",
         "target_selection": null,
-        "prob": 0.616,
+        "prob": 0.617,
         "odds": 1.77,
-        "edge": "+9.0%",
-        "edge_val": 9.0,
-        "composite_score": 5.54,
+        "edge": "+9.1%",
+        "edge_val": 9.1,
+        "composite_score": 5.61,
         "is_pass": false,
         "quoted_market": true,
         "reason": null,
@@ -4226,7 +4233,7 @@
       "real_goal_stats": {
         "avgScoredH": 1.9,
         "avgConcededH": 1.0,
-        "avgScoredA": 1.3,
+        "avgScoredA": 1.29,
         "avgConcededA": 0.75,
         "expectedXg": 3.08
       },
@@ -4250,14 +4257,14 @@
           "delta_h": -0.287,
           "delta_a": 0.151,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.72,
-        "mu_stat": 1.79,
+        "mu_stat": 1.78,
         "lam_mkt": 0.84,
         "mu_mkt": 2.71,
         "lam_final": 0.79,
-        "mu_final": 2.3,
+        "mu_final": 2.29,
         "mkt_p_h": 0.088,
         "mkt_p_d": 0.153,
         "mkt_p_a": 0.759,
@@ -4539,7 +4546,7 @@
           "delta_h": -0.103,
           "delta_a": -0.324,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 2.27,
         "mu_stat": 0.54,
@@ -4812,7 +4819,7 @@
           "delta_h": 0.353,
           "delta_a": -0.218,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 2.42,
         "mu_stat": 0.44,
@@ -5104,7 +5111,7 @@
           "delta_h": -0.435,
           "delta_a": 0.17,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.46,
         "mu_stat": 1.24,
@@ -5119,12 +5126,7 @@
         "close_odds_h": 4.9,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Maribor",
-          "temp_c": 6.1,
-          "precip_mm": 0.0,
-          "wind_kmh": 2.2
-        }
+        "weather": {}
       }
     },
     {
@@ -5401,7 +5403,7 @@
           "delta_h": -0.042,
           "delta_a": 0.151,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.53,
         "mu_stat": 1.13,
@@ -5679,7 +5681,7 @@
           "delta_h": -0.426,
           "delta_a": 0.199,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.78,
         "mu_stat": 1.16,
@@ -5694,12 +5696,7 @@
         "close_odds_h": 3.4,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Tbilisi",
-          "temp_c": 14.5,
-          "precip_mm": 0.0,
-          "wind_kmh": 11.0
-        }
+        "weather": {}
       }
     },
     {
@@ -5957,7 +5954,7 @@
           "delta_h": -0.322,
           "delta_a": 0.022,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 2.32,
         "mu_stat": 0.87,
@@ -6204,7 +6201,7 @@
           "delta_h": -0.715,
           "delta_a": 0.242,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.49,
         "mu_stat": 1.22,
@@ -6480,7 +6477,7 @@
           "delta_h": -0.171,
           "delta_a": -0.13,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.52,
         "mu_stat": 0.67,
@@ -6756,7 +6753,7 @@
           "delta_h": -0.218,
           "delta_a": -0.244,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.98,
         "mu_stat": 0.77,
@@ -6771,7 +6768,12 @@
         "close_odds_h": 1.444,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Stockholm",
+          "temp_c": 4.2,
+          "precip_mm": 0.0,
+          "wind_kmh": 15.8
+        }
       }
     },
     {
@@ -7045,7 +7047,7 @@
           "delta_h": -0.222,
           "delta_a": -0.157,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 2.01,
         "mu_stat": 0.81,
@@ -7060,7 +7062,12 @@
         "close_odds_h": 1.667,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Braga",
+          "temp_c": 14.5,
+          "precip_mm": 1.4,
+          "wind_kmh": 7.7
+        }
       }
     },
     {
@@ -7329,7 +7336,7 @@
           "delta_h": 0.268,
           "delta_a": -0.163,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.42,
         "mu_stat": 0.61,
@@ -7344,7 +7351,12 @@
         "close_odds_h": 2.55,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Belfast",
+          "temp_c": 10.0,
+          "precip_mm": 0.0,
+          "wind_kmh": 17.3
+        }
       }
     },
     {
@@ -7603,7 +7615,7 @@
           "delta_h": 0.187,
           "delta_a": -0.236,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.68,
         "mu_stat": 1.0,
@@ -7618,7 +7630,12 @@
         "close_odds_h": 5.25,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Bucuresti",
+          "temp_c": 3.6,
+          "precip_mm": 0.0,
+          "wind_kmh": 4.7
+        }
       }
     },
     {
@@ -7899,7 +7916,7 @@
           "delta_h": -0.588,
           "delta_a": -0.079,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.59,
         "mu_stat": 0.89,
@@ -7914,12 +7931,7 @@
         "close_odds_h": 1.952,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Brussels",
-          "temp_c": 11.2,
-          "precip_mm": 0.0,
-          "wind_kmh": 16.2
-        }
+        "weather": {}
       }
     },
     {
@@ -8201,7 +8213,7 @@
           "delta_h": -0.106,
           "delta_a": 0.076,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 2.05,
         "mu_stat": 0.99,
@@ -8216,12 +8228,7 @@
         "close_odds_h": 1.333,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Osijek",
-          "temp_c": 7.4,
-          "precip_mm": 0.0,
-          "wind_kmh": 3.6
-        }
+        "weather": {}
       }
     },
     {
@@ -8487,7 +8494,7 @@
           "delta_h": -0.127,
           "delta_a": -0.385,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.73,
         "mu_stat": 0.55,
@@ -8502,12 +8509,7 @@
         "close_odds_h": 2.1,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Madrid",
-          "temp_c": 12.3,
-          "precip_mm": 0.0,
-          "wind_kmh": 8.1
-        }
+        "weather": {}
       }
     },
     {
@@ -8765,7 +8767,7 @@
           "delta_h": 0.296,
           "delta_a": -0.409,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 3.07,
         "mu_stat": 0.37,
@@ -8780,12 +8782,7 @@
         "close_odds_h": 1.154,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Bordeaux",
-          "temp_c": 13.8,
-          "precip_mm": 0.0,
-          "wind_kmh": 14.0
-        }
+        "weather": {}
       }
     },
     {
@@ -9070,7 +9067,7 @@
           "delta_h": -0.254,
           "delta_a": -0.145,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 2.0,
         "mu_stat": 1.1,
@@ -9085,12 +9082,7 @@
         "close_odds_h": 1.87,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Berlin",
-          "temp_c": 8.9,
-          "precip_mm": 0.0,
-          "wind_kmh": 17.0
-        }
+        "weather": {}
       }
     },
     {
@@ -9348,7 +9340,7 @@
           "delta_h": 0.365,
           "delta_a": -0.321,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.96,
         "mu_stat": 0.44,
@@ -9638,7 +9630,7 @@
           "delta_h": -0.635,
           "delta_a": -0.154,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 1.38,
         "mu_stat": 1.3,
@@ -9653,7 +9645,12 @@
         "close_odds_h": 2.4,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Copenhagen",
+          "temp_c": 5.4,
+          "precip_mm": 0.0,
+          "wind_kmh": 15.5
+        }
       }
     },
     {
@@ -9914,7 +9911,7 @@
           "delta_h": -0.524,
           "delta_a": 0.151,
           "mse_reduction_pct": 15.1,
-          "dev_reduction_pct": 13.3
+          "dev_reduction_pct": 13.4
         },
         "lam_stat": 0.51,
         "mu_stat": 1.75,
@@ -9929,7 +9926,12 @@
         "close_odds_h": 7.5,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Cardiff",
+          "temp_c": 10.7,
+          "precip_mm": 0.0,
+          "wind_kmh": 14.8
+        }
       }
     }
   ],
