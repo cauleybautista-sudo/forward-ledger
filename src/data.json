@@ -853,7 +853,12 @@
         "close_odds_h": 2.05,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Tirana",
+          "temp_c": 20.9,
+          "precip_mm": 0.0,
+          "wind_kmh": 23.2
+        }
       }
     },
     {
@@ -2554,7 +2559,7 @@
           "base_lam": 1.35,
           "base_mu": 1.26,
           "delta_h": 0.137,
-          "delta_a": -0.218,
+          "delta_a": -0.219,
           "mse_reduction_pct": 15.3,
           "dev_reduction_pct": 13.4
         },
@@ -2571,12 +2576,7 @@
         "close_odds_h": 2.4,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Chisinau",
-          "temp_c": 13.7,
-          "precip_mm": 0.1,
-          "wind_kmh": 24.2
-        }
+        "weather": {}
       }
     },
     {
@@ -2876,12 +2876,7 @@
         "close_odds_h": 1.667,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Encamp",
-          "temp_c": 5.8,
-          "precip_mm": 0.0,
-          "wind_kmh": 1.8
-        }
+        "weather": {}
       }
     },
     {
@@ -3430,7 +3425,12 @@
         "close_odds_h": 4.9,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Plovdiv",
+          "temp_c": 15.3,
+          "precip_mm": 0.0,
+          "wind_kmh": 8.1
+        }
       }
     },
     {
@@ -3984,7 +3984,12 @@
         "close_odds_h": 1.37,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Kosice",
+          "temp_c": 4.1,
+          "precip_mm": 0.0,
+          "wind_kmh": 4.3
+        }
       }
     },
     {
@@ -5114,12 +5119,7 @@
         "close_odds_h": 4.9,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Maribor",
-          "temp_c": 6.1,
-          "precip_mm": 0.0,
-          "wind_kmh": 2.2
-        }
+        "weather": {}
       }
     },
     {
@@ -8221,7 +8221,12 @@
         "close_odds_h": 1.333,
         "starters_announced": true,
         "injuries": [],
-        "weather": {}
+        "weather": {
+          "city": "Osijek",
+          "temp_c": 7.4,
+          "precip_mm": 0.0,
+          "wind_kmh": 3.6
+        }
       }
     },
     {
