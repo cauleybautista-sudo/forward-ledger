@@ -835,7 +835,7 @@
           "ml_active": true,
           "base_lam": 1.38,
           "base_mu": 0.77,
-          "delta_h": -0.119,
+          "delta_h": -0.123,
           "delta_a": -0.13,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -867,31 +867,31 @@
       "competition": "UEFA Nations League",
       "fixture": "San Marino vs Belarus",
       "selection": "Away Win",
-      "model_prob": 0.818,
-      "closing_odds": 1.22,
-      "implied_prob": 0.82,
+      "model_prob": 0.825,
+      "closing_odds": 1.21,
+      "implied_prob": 0.826,
       "edge": "+0.0%",
       "status": "PENDING",
       "home_team": "San Marino",
       "away_team": "Belarus",
-      "p_h": 0.038,
-      "p_d": 0.144,
-      "p_a": 0.818,
+      "p_h": 0.039,
+      "p_d": 0.136,
+      "p_a": 0.825,
       "pred_score": "0-3",
-      "pred_score_prob": 0.135,
-      "pred_score_pct": 13.5,
+      "pred_score_prob": 0.133,
+      "pred_score_pct": 13.3,
       "sec_score": "0-4",
-      "sec_score_prob": 0.08,
-      "sec_score_pct": 8.0,
+      "sec_score_prob": 0.083,
+      "sec_score_pct": 8.3,
       "thi_score": "0-5",
-      "thi_score_prob": 0.038,
-      "thi_score_pct": 3.8,
+      "thi_score_prob": 0.042,
+      "thi_score_pct": 4.2,
       "result_pick": {
         "market": "Match Result",
         "pick": "Away Win",
         "selection": "Away Win",
-        "prob": 0.818,
-        "odds": 1.22,
+        "prob": 0.825,
+        "odds": 1.21,
         "edge": "+0.0%",
         "edge_val": 0.0,
         "composite_score": 0.41,
@@ -905,8 +905,8 @@
         "pick": "Over 2.5",
         "selection": "Over 2.5",
         "target_selection": null,
-        "prob": 0.524,
-        "odds": 1.91,
+        "prob": 0.561,
+        "odds": 1.78,
         "edge": "Fair Price",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -920,8 +920,8 @@
         "pick": "BTTS No",
         "selection": "BTTS No",
         "target_selection": null,
-        "prob": 0.671,
-        "odds": 1.49,
+        "prob": 0.643,
+        "odds": 1.56,
         "edge": "Fair Price",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -936,14 +936,14 @@
         "pick": "NO PICK (PASS)",
         "selection": "NO PICK (PASS)",
         "target_selection": "Corners Under 9.5",
-        "prob": 0.542,
-        "odds": 1.85,
+        "prob": 0.538,
+        "odds": 1.86,
         "edge": "0.0%",
         "edge_val": 0.0,
         "composite_score": 0.0,
         "is_pass": true,
         "quoted_market": false,
-        "reason": "Territorial Block Deflection Risk (Possession Skew 73% >= 38%)",
+        "reason": "Territorial Block Deflection Risk (Possession Skew 72% >= 38%)",
         "status": "PENDING"
       },
       "is_best": true,
@@ -951,8 +951,8 @@
         "market": "Match Result",
         "pick": "Away Win",
         "selection": "Away Win",
-        "prob": 0.818,
-        "odds": 1.22,
+        "prob": 0.825,
+        "odds": 1.21,
         "edge": "+0.0%",
         "edge_val": 0.0,
         "composite_score": 0.41,
@@ -1090,11 +1090,11 @@
         }
       ],
       "real_goal_stats": {
-        "avgScoredH": 2.39,
+        "avgScoredH": 2.4,
         "avgConcededH": 0.75,
-        "avgScoredA": 2.01,
+        "avgScoredA": 2.06,
         "avgConcededA": 0.75,
-        "expectedXg": 2.74
+        "expectedXg": 2.91
       },
       "real_corner_stats": {
         "avgCornersH": 3.6,
@@ -1111,19 +1111,19 @@
         "af_fixture_id": null,
         "ml_engine": {
           "ml_active": true,
-          "base_lam": 0.65,
-          "base_mu": 2.01,
+          "base_lam": 0.7,
+          "base_mu": 2.14,
           "delta_h": -0.28,
           "delta_a": 0.363,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 0.37,
-        "mu_stat": 2.37,
-        "lam_mkt": 0.37,
-        "mu_mkt": 2.37,
-        "lam_final": 0.37,
-        "mu_final": 2.37,
+        "lam_stat": 0.41,
+        "mu_stat": 2.5,
+        "lam_mkt": 0.41,
+        "mu_mkt": 2.5,
+        "lam_final": 0.41,
+        "mu_final": 2.5,
         "mkt_p_h": null,
         "mkt_p_d": null,
         "mkt_p_a": null,
@@ -1131,12 +1131,7 @@
         "close_odds_h": null,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Serravalle",
-          "temp_c": 20.9,
-          "precip_mm": 0.0,
-          "wind_kmh": 36.7
-        }
+        "weather": {}
       }
     },
     {
@@ -1399,7 +1394,7 @@
           "ml_active": true,
           "base_lam": 2.75,
           "base_mu": 0.82,
-          "delta_h": 0.078,
+          "delta_h": 0.076,
           "delta_a": -0.272,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -1417,12 +1412,7 @@
         "close_odds_h": 1.256,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "London",
-          "temp_c": 5.8,
-          "precip_mm": 0.0,
-          "wind_kmh": 12.6
-        }
+        "weather": {}
       }
     },
     {
@@ -1711,12 +1701,7 @@
         "close_odds_h": 12.0,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Prague",
-          "temp_c": 6.2,
-          "precip_mm": 0.1,
-          "wind_kmh": 9.4
-        }
+        "weather": {}
       }
     },
     {
@@ -1732,18 +1717,18 @@
       "status": "PENDING",
       "home_team": "Italy",
       "away_team": "France",
-      "p_h": 0.278,
-      "p_d": 0.272,
+      "p_h": 0.282,
+      "p_d": 0.268,
       "p_a": 0.45,
       "pred_score": "1-2",
-      "pred_score_prob": 0.092,
-      "pred_score_pct": 9.2,
+      "pred_score_prob": 0.093,
+      "pred_score_pct": 9.3,
       "sec_score": "1-3",
-      "sec_score_prob": 0.047,
-      "sec_score_pct": 4.7,
+      "sec_score_prob": 0.049,
+      "sec_score_pct": 4.9,
       "thi_score": "2-3",
-      "thi_score_prob": 0.028,
-      "thi_score_pct": 2.8,
+      "thi_score_prob": 0.029,
+      "thi_score_pct": 2.9,
       "result_pick": {
         "market": "Match Result",
         "pick": "Away Win",
@@ -1760,17 +1745,17 @@
       "goal_total_pick": {
         "market": "Goal Total",
         "line": 2.5,
-        "pick": "NO PICK (PASS)",
-        "selection": "NO PICK (PASS)",
-        "target_selection": "Over 2.5",
-        "prob": 0.506,
+        "pick": "Over 2.5",
+        "selection": "Over 2.5",
+        "target_selection": null,
+        "prob": 0.523,
         "odds": 1.69,
-        "edge": "-14.5%",
-        "edge_val": -14.5,
+        "edge": "-11.6%",
+        "edge_val": -11.6,
         "composite_score": 0.0,
-        "is_pass": true,
+        "is_pass": false,
         "quoted_market": true,
-        "reason": "Spread Coin-Flip (48%-52%)",
+        "reason": null,
         "status": "PENDING"
       },
       "btts_pick": {
@@ -1778,8 +1763,8 @@
         "pick": "BTTS Yes",
         "selection": "BTTS Yes",
         "target_selection": null,
-        "prob": 0.546,
-        "odds": 1.83,
+        "prob": 0.559,
+        "odds": 1.79,
         "edge": "Fair Price",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -1794,8 +1779,8 @@
         "pick": "Corners Under 9.5",
         "selection": "Corners Under 9.5",
         "target_selection": null,
-        "prob": 0.559,
-        "odds": 1.79,
+        "prob": 0.556,
+        "odds": 1.8,
         "edge": "Fair Price",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -1963,11 +1948,11 @@
         }
       ],
       "real_goal_stats": {
-        "avgScoredH": 1.81,
+        "avgScoredH": 1.85,
         "avgConcededH": 0.88,
-        "avgScoredA": 2.09,
+        "avgScoredA": 2.12,
         "avgConcededA": 1.25,
-        "expectedXg": 2.7
+        "expectedXg": 2.78
       },
       "real_corner_stats": {
         "avgCornersH": 3.9,
@@ -1984,19 +1969,19 @@
         "af_fixture_id": null,
         "ml_engine": {
           "ml_active": true,
-          "base_lam": 1.37,
-          "base_mu": 1.4,
-          "delta_h": -0.196,
+          "base_lam": 1.46,
+          "base_mu": 1.49,
+          "delta_h": -0.198,
           "delta_a": -0.153,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 1.17,
-        "mu_stat": 1.25,
+        "lam_stat": 1.26,
+        "mu_stat": 1.33,
         "lam_mkt": 1.16,
         "mu_mkt": 1.77,
-        "lam_final": 1.16,
-        "mu_final": 1.54,
+        "lam_final": 1.21,
+        "mu_final": 1.57,
         "mkt_p_h": 0.235,
         "mkt_p_d": 0.258,
         "mkt_p_a": 0.507,
@@ -2004,12 +1989,7 @@
         "close_odds_h": 3.95,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Milano",
-          "temp_c": 14.8,
-          "precip_mm": 1.8,
-          "wind_kmh": 32.1
-        }
+        "weather": {}
       }
     },
     {
@@ -2264,7 +2244,7 @@
           "ml_active": true,
           "base_lam": 1.91,
           "base_mu": 0.62,
-          "delta_h": 0.407,
+          "delta_h": 0.404,
           "delta_a": -0.201,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -2282,12 +2262,7 @@
         "close_odds_h": 1.25,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Podgorica",
-          "temp_c": 17.1,
-          "precip_mm": 1.7,
-          "wind_kmh": 8.1
-        }
+        "weather": {}
       }
     },
     {
@@ -2559,7 +2534,7 @@
           "ml_active": true,
           "base_lam": 1.36,
           "base_mu": 1.27,
-          "delta_h": 0.319,
+          "delta_h": 0.316,
           "delta_a": -0.141,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -2577,12 +2552,7 @@
         "close_odds_h": 2.4,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Chisinau",
-          "temp_c": 13.7,
-          "precip_mm": 0.1,
-          "wind_kmh": 24.2
-        }
+        "weather": {}
       }
     },
     {
@@ -2856,7 +2826,7 @@
           "ml_active": true,
           "base_lam": 1.14,
           "base_mu": 0.62,
-          "delta_h": 0.079,
+          "delta_h": 0.078,
           "delta_a": -0.029,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -2874,12 +2844,7 @@
         "close_odds_h": 1.667,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Encamp",
-          "temp_c": 5.8,
-          "precip_mm": 0.0,
-          "wind_kmh": 1.8
-        }
+        "weather": {}
       }
     },
     {
@@ -3988,12 +3953,7 @@
         "close_odds_h": 1.37,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Kosice",
-          "temp_c": 4.1,
-          "precip_mm": 0.0,
-          "wind_kmh": 4.3
-        }
+        "weather": {}
       }
     },
     {
@@ -4002,33 +3962,33 @@
       "competition": "UEFA Nations League",
       "fixture": "Serbia vs Germany",
       "selection": "Under 3.5",
-      "model_prob": 0.618,
+      "model_prob": 0.619,
       "closing_odds": 1.77,
       "implied_prob": 0.088,
-      "edge": "+9.3%",
+      "edge": "+9.5%",
       "status": "PENDING",
       "home_team": "Serbia",
       "away_team": "Germany",
       "p_h": 0.11,
-      "p_d": 0.192,
-      "p_a": 0.698,
+      "p_d": 0.191,
+      "p_a": 0.699,
       "pred_score": "0-2",
-      "pred_score_prob": 0.115,
-      "pred_score_pct": 11.5,
+      "pred_score_prob": 0.116,
+      "pred_score_pct": 11.6,
       "sec_score": "1-2",
       "sec_score_prob": 0.1,
       "sec_score_pct": 10.0,
       "thi_score": "0-1",
-      "thi_score_prob": 0.098,
-      "thi_score_pct": 9.8,
+      "thi_score_prob": 0.099,
+      "thi_score_pct": 9.9,
       "result_pick": {
         "market": "Match Result",
         "pick": "Away Win",
         "selection": "Away Win",
-        "prob": 0.698,
+        "prob": 0.699,
         "odds": 1.21,
-        "edge": "-15.5%",
-        "edge_val": -15.5,
+        "edge": "-15.4%",
+        "edge_val": -15.4,
         "composite_score": 0.35,
         "is_pass": false,
         "quoted_market": true,
@@ -4040,11 +4000,11 @@
         "pick": "Under 3.5",
         "selection": "Under 3.5",
         "target_selection": null,
-        "prob": 0.618,
+        "prob": 0.619,
         "odds": 1.77,
-        "edge": "+9.3%",
-        "edge_val": 9.3,
-        "composite_score": 5.75,
+        "edge": "+9.5%",
+        "edge_val": 9.5,
+        "composite_score": 5.88,
         "is_pass": false,
         "quoted_market": true,
         "reason": null,
@@ -4055,8 +4015,8 @@
         "pick": "NO PICK (PASS)",
         "selection": "NO PICK (PASS)",
         "target_selection": "BTTS Yes",
-        "prob": 0.512,
-        "odds": 1.95,
+        "prob": 0.51,
+        "odds": 1.96,
         "edge": "0.0%",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -4071,7 +4031,7 @@
         "pick": "Corners Over 9.5",
         "selection": "Corners Over 9.5",
         "target_selection": null,
-        "prob": 0.553,
+        "prob": 0.554,
         "odds": 1.81,
         "edge": "Fair Price",
         "edge_val": 0.0,
@@ -4088,11 +4048,11 @@
         "pick": "Under 3.5",
         "selection": "Under 3.5",
         "target_selection": null,
-        "prob": 0.618,
+        "prob": 0.619,
         "odds": 1.77,
-        "edge": "+9.3%",
-        "edge_val": 9.3,
-        "composite_score": 5.75,
+        "edge": "+9.5%",
+        "edge_val": 9.5,
+        "composite_score": 5.88,
         "is_pass": false,
         "quoted_market": true,
         "reason": null,
@@ -4232,7 +4192,7 @@
         "avgConcededH": 1.0,
         "avgScoredA": 1.27,
         "avgConcededA": 0.75,
-        "expectedXg": 3.08
+        "expectedXg": 3.07
       },
       "real_corner_stats": {
         "avgCornersH": 3.3,
@@ -4256,7 +4216,7 @@
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 0.76,
+        "lam_stat": 0.75,
         "mu_stat": 1.73,
         "lam_mkt": 0.84,
         "mu_mkt": 2.71,
@@ -4269,12 +4229,7 @@
         "close_odds_h": 10.5,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Belgrade",
-          "temp_c": 7.6,
-          "precip_mm": 0.3,
-          "wind_kmh": 14.8
-        }
+        "weather": {}
       }
     },
     {
@@ -4545,7 +4500,7 @@
           "ml_active": true,
           "base_lam": 2.4,
           "base_mu": 0.88,
-          "delta_h": 0.001,
+          "delta_h": -0.001,
           "delta_a": -0.274,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -4563,12 +4518,7 @@
         "close_odds_h": 1.455,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Amsterdam",
-          "temp_c": 6.6,
-          "precip_mm": 0.0,
-          "wind_kmh": 6.5
-        }
+        "weather": {}
       }
     },
     {
@@ -4577,22 +4527,22 @@
       "competition": "UEFA Nations League",
       "fixture": "Scotland vs North Macedonia",
       "selection": "Home Win",
-      "model_prob": 0.793,
+      "model_prob": 0.794,
       "closing_odds": 1.18,
       "implied_prob": 0.786,
-      "edge": "-6.3%",
+      "edge": "-6.1%",
       "status": "PENDING",
       "home_team": "Scotland",
       "away_team": "North Macedonia",
-      "p_h": 0.793,
+      "p_h": 0.794,
       "p_d": 0.15,
-      "p_a": 0.057,
+      "p_a": 0.056,
       "pred_score": "3-0",
       "pred_score_prob": 0.117,
       "pred_score_pct": 11.7,
       "sec_score": "2-1",
-      "sec_score_prob": 0.091,
-      "sec_score_pct": 9.1,
+      "sec_score_prob": 0.09,
+      "sec_score_pct": 9.0,
       "thi_score": "3-1",
       "thi_score_prob": 0.075,
       "thi_score_pct": 7.5,
@@ -4600,10 +4550,10 @@
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.793,
+        "prob": 0.794,
         "odds": 1.18,
-        "edge": "-6.3%",
-        "edge_val": -6.3,
+        "edge": "-6.1%",
+        "edge_val": -6.1,
         "composite_score": 0.4,
         "is_pass": false,
         "quoted_market": true,
@@ -4615,10 +4565,10 @@
         "pick": "Over 2.5",
         "selection": "Over 2.5",
         "target_selection": null,
-        "prob": 0.584,
+        "prob": 0.585,
         "odds": 1.57,
-        "edge": "-8.3%",
-        "edge_val": -8.3,
+        "edge": "-8.1%",
+        "edge_val": -8.1,
         "composite_score": 0.0,
         "is_pass": false,
         "quoted_market": true,
@@ -4661,10 +4611,10 @@
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.793,
+        "prob": 0.794,
         "odds": 1.18,
-        "edge": "-6.3%",
-        "edge_val": -6.3,
+        "edge": "-6.1%",
+        "edge_val": -6.1,
         "composite_score": 0.4,
         "is_pass": false,
         "quoted_market": true,
@@ -4804,7 +4754,7 @@
         "avgConcededH": 0.63,
         "avgScoredA": 1.92,
         "avgConcededA": 0.5,
-        "expectedXg": 3.03
+        "expectedXg": 3.04
       },
       "real_corner_stats": {
         "avgCornersH": 4.7,
@@ -4823,12 +4773,12 @@
           "ml_active": true,
           "base_lam": 2.08,
           "base_mu": 0.64,
-          "delta_h": 0.321,
+          "delta_h": 0.326,
           "delta_a": -0.177,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 2.4,
+        "lam_stat": 2.41,
         "mu_stat": 0.46,
         "lam_mkt": 2.56,
         "mu_mkt": 0.61,
@@ -4841,12 +4791,7 @@
         "close_odds_h": 1.182,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Glasgow",
-          "temp_c": 6.0,
-          "precip_mm": 0.0,
-          "wind_kmh": 11.9
-        }
+        "weather": {}
       }
     },
     {
@@ -5138,12 +5083,7 @@
         "close_odds_h": 4.9,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Maribor",
-          "temp_c": 6.1,
-          "precip_mm": 0.0,
-          "wind_kmh": 2.2
-        }
+        "weather": {}
       }
     },
     {
@@ -5417,7 +5357,7 @@
           "ml_active": true,
           "base_lam": 1.56,
           "base_mu": 0.95,
-          "delta_h": -0.056,
+          "delta_h": -0.057,
           "delta_a": 0.203,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -5695,7 +5635,7 @@
           "ml_active": true,
           "base_lam": 1.21,
           "base_mu": 0.96,
-          "delta_h": -0.287,
+          "delta_h": -0.288,
           "delta_a": 0.113,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -5973,7 +5913,7 @@
           "ml_active": true,
           "base_lam": 2.71,
           "base_mu": 0.86,
-          "delta_h": -0.587,
+          "delta_h": -0.589,
           "delta_a": -0.039,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -5991,12 +5931,7 @@
         "close_odds_h": 1.263,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Oslo",
-          "temp_c": 2.1,
-          "precip_mm": 0.0,
-          "wind_kmh": 7.2
-        }
+        "weather": {}
       }
     },
     {
@@ -6224,7 +6159,7 @@
           "ml_active": true,
           "base_lam": 2.19,
           "base_mu": 0.99,
-          "delta_h": -0.046,
+          "delta_h": -0.047,
           "delta_a": -0.036,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -6500,7 +6435,7 @@
           "ml_active": true,
           "base_lam": 1.72,
           "base_mu": 0.79,
-          "delta_h": -0.088,
+          "delta_h": -0.09,
           "delta_a": -0.133,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -6518,12 +6453,7 @@
         "close_odds_h": 1.69,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Linz",
-          "temp_c": 4.9,
-          "precip_mm": 0.0,
-          "wind_kmh": 5.5
-        }
+        "weather": {}
       }
     },
     {
@@ -6539,8 +6469,8 @@
       "status": "PENDING",
       "home_team": "Sweden",
       "away_team": "Bosnia and Herzegovina",
-      "p_h": 0.645,
-      "p_d": 0.215,
+      "p_h": 0.646,
+      "p_d": 0.214,
       "p_a": 0.14,
       "pred_score": "2-1",
       "pred_score_prob": 0.101,
@@ -6555,10 +6485,10 @@
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.645,
+        "prob": 0.646,
         "odds": 1.44,
-        "edge": "-6.9%",
-        "edge_val": -6.9,
+        "edge": "-6.7%",
+        "edge_val": -6.7,
         "composite_score": 0.32,
         "is_pass": false,
         "quoted_market": true,
@@ -6585,7 +6515,7 @@
         "pick": "BTTS Yes",
         "selection": "BTTS Yes",
         "target_selection": null,
-        "prob": 0.521,
+        "prob": 0.522,
         "odds": 1.92,
         "edge": "Fair Price",
         "edge_val": 0.0,
@@ -6781,16 +6711,16 @@
           "ml_active": true,
           "base_lam": 2.21,
           "base_mu": 1.05,
-          "delta_h": -0.24,
+          "delta_h": -0.229,
           "delta_a": -0.293,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 1.97,
+        "lam_stat": 1.98,
         "mu_stat": 0.75,
         "lam_mkt": 2.17,
         "mu_mkt": 0.97,
-        "lam_final": 2.08,
+        "lam_final": 2.09,
         "mu_final": 0.87,
         "mkt_p_h": 0.637,
         "mkt_p_d": 0.209,
@@ -6799,12 +6729,7 @@
         "close_odds_h": 1.444,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Stockholm",
-          "temp_c": 4.2,
-          "precip_mm": 0.0,
-          "wind_kmh": 15.8
-        }
+        "weather": {}
       }
     },
     {
@@ -7075,7 +7000,7 @@
           "ml_active": true,
           "base_lam": 2.26,
           "base_mu": 0.96,
-          "delta_h": -0.19,
+          "delta_h": -0.192,
           "delta_a": -0.203,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -7093,12 +7018,7 @@
         "close_odds_h": 1.667,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Braga",
-          "temp_c": 14.5,
-          "precip_mm": 1.4,
-          "wind_kmh": 7.7
-        }
+        "weather": {}
       }
     },
     {
@@ -7106,35 +7026,35 @@
       "kickoff": "2026-11-14T19:45:00Z",
       "competition": "UEFA Nations League",
       "fixture": "Northern Ireland vs Ukraine",
-      "selection": "Home Win",
-      "model_prob": 0.481,
-      "closing_odds": 2.55,
+      "selection": "Corners Under 9.5",
+      "model_prob": 0.672,
+      "closing_odds": 1.49,
       "implied_prob": 0.362,
-      "edge": "+22.7%",
+      "edge": "Fair Price",
       "status": "PENDING",
       "home_team": "Northern Ireland",
       "away_team": "Ukraine",
-      "p_h": 0.481,
-      "p_d": 0.305,
-      "p_a": 0.214,
+      "p_h": 0.479,
+      "p_d": 0.306,
+      "p_a": 0.215,
       "pred_score": "1-0",
       "pred_score_prob": 0.15,
       "pred_score_pct": 15.0,
       "sec_score": "2-0",
-      "sec_score_prob": 0.106,
-      "sec_score_pct": 10.6,
+      "sec_score_prob": 0.105,
+      "sec_score_pct": 10.5,
       "thi_score": "2-0",
-      "thi_score_prob": 0.106,
-      "thi_score_pct": 10.6,
+      "thi_score_prob": 0.105,
+      "thi_score_pct": 10.5,
       "result_pick": {
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.481,
+        "prob": 0.479,
         "odds": 2.55,
-        "edge": "+22.7%",
-        "edge_val": 22.7,
-        "composite_score": 10.92,
+        "edge": "+22.1%",
+        "edge_val": 22.1,
+        "composite_score": 10.59,
         "is_pass": false,
         "quoted_market": true,
         "status": "PENDING"
@@ -7145,7 +7065,7 @@
         "pick": "Under 2.5",
         "selection": "Under 2.5",
         "target_selection": null,
-        "prob": 0.636,
+        "prob": 0.638,
         "odds": 1.57,
         "edge": "Fair Price",
         "edge_val": 0.0,
@@ -7160,8 +7080,8 @@
         "pick": "BTTS No",
         "selection": "BTTS No",
         "target_selection": null,
-        "prob": 0.583,
-        "odds": 1.72,
+        "prob": 0.584,
+        "odds": 1.71,
         "edge": "Fair Price",
         "edge_val": 0.0,
         "composite_score": 0.0,
@@ -7188,16 +7108,19 @@
       },
       "is_best": true,
       "best_pick": {
-        "market": "Match Result",
-        "pick": "Home Win",
-        "selection": "Home Win",
-        "prob": 0.481,
-        "odds": 2.55,
-        "edge": "+22.7%",
-        "edge_val": 22.7,
-        "composite_score": 10.92,
+        "market": "Corners",
+        "line": 9.5,
+        "pick": "Corners Under 9.5",
+        "selection": "Corners Under 9.5",
+        "target_selection": null,
+        "prob": 0.672,
+        "odds": 1.49,
+        "edge": "Fair Price",
+        "edge_val": 0.0,
+        "composite_score": 0.0,
         "is_pass": false,
-        "quoted_market": true,
+        "quoted_market": false,
+        "reason": null,
         "status": "PENDING"
       },
       "unmapped_team": false,
@@ -7330,11 +7253,11 @@
         }
       ],
       "real_goal_stats": {
-        "avgScoredH": 1.49,
+        "avgScoredH": 1.48,
         "avgConcededH": 0.63,
         "avgScoredA": 1.22,
         "avgConcededA": 0.75,
-        "expectedXg": 2.11
+        "expectedXg": 2.1
       },
       "real_corner_stats": {
         "avgCornersH": 3.7,
@@ -7353,16 +7276,16 @@
           "ml_active": true,
           "base_lam": 1.16,
           "base_mu": 0.78,
-          "delta_h": 0.466,
+          "delta_h": 0.454,
           "delta_a": -0.197,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 1.63,
+        "lam_stat": 1.62,
         "mu_stat": 0.58,
         "lam_mkt": 1.06,
         "mu_mkt": 0.96,
-        "lam_final": 1.32,
+        "lam_final": 1.31,
         "mu_final": 0.79,
         "mkt_p_h": 0.362,
         "mkt_p_d": 0.324,
@@ -7632,7 +7555,7 @@
           "ml_active": true,
           "base_lam": 1.51,
           "base_mu": 1.22,
-          "delta_h": 0.085,
+          "delta_h": 0.092,
           "delta_a": -0.236,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -7926,7 +7849,7 @@
           "ml_active": true,
           "base_lam": 2.24,
           "base_mu": 0.98,
-          "delta_h": -0.196,
+          "delta_h": -0.198,
           "delta_a": -0.195,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -8220,7 +8143,7 @@
           "ml_active": true,
           "base_lam": 2.17,
           "base_mu": 0.92,
-          "delta_h": 0.063,
+          "delta_h": 0.061,
           "delta_a": -0.219,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -8252,19 +8175,19 @@
       "competition": "UEFA Nations League",
       "fixture": "Spain vs England",
       "selection": "Home Win",
-      "model_prob": 0.558,
+      "model_prob": 0.557,
       "closing_odds": 2.1,
       "implied_prob": 0.442,
-      "edge": "+17.2%",
+      "edge": "+17.0%",
       "status": "PENDING",
       "home_team": "Spain",
       "away_team": "England",
-      "p_h": 0.558,
+      "p_h": 0.557,
       "p_d": 0.241,
-      "p_a": 0.201,
+      "p_a": 0.202,
       "pred_score": "2-1",
-      "pred_score_prob": 0.1,
-      "pred_score_pct": 10.0,
+      "pred_score_prob": 0.099,
+      "pred_score_pct": 9.9,
       "sec_score": "1-1",
       "sec_score_prob": 0.114,
       "sec_score_pct": 11.4,
@@ -8275,11 +8198,11 @@
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.558,
+        "prob": 0.557,
         "odds": 2.1,
-        "edge": "+17.2%",
-        "edge_val": 17.2,
-        "composite_score": 9.6,
+        "edge": "+17.0%",
+        "edge_val": 17.0,
+        "composite_score": 9.47,
         "is_pass": false,
         "quoted_market": true,
         "status": "PENDING"
@@ -8290,11 +8213,11 @@
         "pick": "Under 3.5",
         "selection": "Under 3.5",
         "target_selection": null,
-        "prob": 0.649,
+        "prob": 0.65,
         "odds": 1.61,
-        "edge": "+4.2%",
-        "edge_val": 4.2,
-        "composite_score": 2.73,
+        "edge": "+4.4%",
+        "edge_val": 4.4,
+        "composite_score": 2.86,
         "is_pass": false,
         "quoted_market": true,
         "reason": null,
@@ -8305,7 +8228,7 @@
         "pick": "BTTS Yes",
         "selection": "BTTS Yes",
         "target_selection": null,
-        "prob": 0.557,
+        "prob": 0.556,
         "odds": 1.8,
         "edge": "Fair Price",
         "edge_val": 0.0,
@@ -8321,7 +8244,7 @@
         "pick": "Corners Under 9.5",
         "selection": "Corners Under 9.5",
         "target_selection": null,
-        "prob": 0.558,
+        "prob": 0.559,
         "odds": 1.79,
         "edge": "Fair Price",
         "edge_val": 0.0,
@@ -8336,11 +8259,11 @@
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.558,
+        "prob": 0.557,
         "odds": 2.1,
-        "edge": "+17.2%",
-        "edge_val": 17.2,
-        "composite_score": 9.6,
+        "edge": "+17.0%",
+        "edge_val": 17.0,
+        "composite_score": 9.47,
         "is_pass": false,
         "quoted_market": true,
         "status": "PENDING"
@@ -8487,7 +8410,7 @@
         "avgConcededH": 1.13,
         "avgScoredA": 2.32,
         "avgConcededA": 0.88,
-        "expectedXg": 2.94
+        "expectedXg": 2.93
       },
       "real_corner_stats": {
         "avgCornersH": 5.4,
@@ -8506,12 +8429,12 @@
           "ml_active": true,
           "base_lam": 1.9,
           "base_mu": 0.93,
-          "delta_h": 0.096,
+          "delta_h": 0.092,
           "delta_a": -0.398,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 2.0,
+        "lam_stat": 1.99,
         "mu_stat": 0.53,
         "lam_mkt": 1.78,
         "mu_mkt": 1.49,
@@ -8784,7 +8707,7 @@
           "ml_active": true,
           "base_lam": 2.73,
           "base_mu": 0.78,
-          "delta_h": 0.279,
+          "delta_h": 0.277,
           "delta_a": -0.277,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -8802,12 +8725,7 @@
         "close_odds_h": 1.154,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Bordeaux",
-          "temp_c": 13.8,
-          "precip_mm": 0.0,
-          "wind_kmh": 14.0
-        }
+        "weather": {}
       }
     },
     {
@@ -9089,7 +9007,7 @@
           "ml_active": true,
           "base_lam": 2.25,
           "base_mu": 1.25,
-          "delta_h": -0.334,
+          "delta_h": -0.336,
           "delta_a": -0.201,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
@@ -9107,12 +9025,7 @@
         "close_odds_h": 1.87,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Berlin",
-          "temp_c": 8.9,
-          "precip_mm": 0.0,
-          "wind_kmh": 17.0
-        }
+        "weather": {}
       }
     },
     {
@@ -9121,16 +9034,16 @@
       "competition": "UEFA Nations League",
       "fixture": "Greece vs Serbia",
       "selection": "Home Win",
-      "model_prob": 0.665,
+      "model_prob": 0.666,
       "closing_odds": 1.46,
       "implied_prob": 0.633,
-      "edge": "-3.2%",
+      "edge": "-3.1%",
       "status": "PENDING",
       "home_team": "Greece",
       "away_team": "Serbia",
-      "p_h": 0.665,
+      "p_h": 0.666,
       "p_d": 0.215,
-      "p_a": 0.12,
+      "p_a": 0.119,
       "pred_score": "2-1",
       "pred_score_prob": 0.099,
       "pred_score_pct": 9.9,
@@ -9144,10 +9057,10 @@
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.665,
+        "prob": 0.666,
         "odds": 1.46,
-        "edge": "-3.2%",
-        "edge_val": -3.2,
+        "edge": "-3.1%",
+        "edge_val": -3.1,
         "composite_score": 0.33,
         "is_pass": false,
         "quoted_market": true,
@@ -9159,10 +9072,10 @@
         "pick": "Over 2.5",
         "selection": "Over 2.5",
         "target_selection": null,
-        "prob": 0.522,
+        "prob": 0.523,
         "odds": 1.67,
-        "edge": "-13.0%",
-        "edge_val": -13.0,
+        "edge": "-12.8%",
+        "edge_val": -12.8,
         "composite_score": 0.0,
         "is_pass": false,
         "quoted_market": true,
@@ -9190,7 +9103,7 @@
         "pick": "NO PICK (PASS)",
         "selection": "NO PICK (PASS)",
         "target_selection": "Corners Under 9.5",
-        "prob": 0.546,
+        "prob": 0.545,
         "odds": 1.83,
         "edge": "0.0%",
         "edge_val": 0.0,
@@ -9205,10 +9118,10 @@
         "market": "Match Result",
         "pick": "Home Win",
         "selection": "Home Win",
-        "prob": 0.665,
+        "prob": 0.666,
         "odds": 1.46,
-        "edge": "-3.2%",
-        "edge_val": -3.2,
+        "edge": "-3.1%",
+        "edge_val": -3.1,
         "composite_score": 0.33,
         "is_pass": false,
         "quoted_market": true,
@@ -9348,7 +9261,7 @@
         "avgConcededH": 0.88,
         "avgScoredA": 1.57,
         "avgConcededA": 1.0,
-        "expectedXg": 2.76
+        "expectedXg": 2.77
       },
       "real_corner_stats": {
         "avgCornersH": 4.3,
@@ -9367,12 +9280,12 @@
           "ml_active": true,
           "base_lam": 1.61,
           "base_mu": 0.75,
-          "delta_h": 0.346,
+          "delta_h": 0.353,
           "delta_a": -0.219,
           "mse_reduction_pct": 14.8,
           "dev_reduction_pct": 13.4
         },
-        "lam_stat": 1.95,
+        "lam_stat": 1.96,
         "mu_stat": 0.53,
         "lam_mkt": 2.08,
         "mu_mkt": 0.92,
@@ -9385,12 +9298,7 @@
         "close_odds_h": 1.455,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Volos",
-          "temp_c": 16.7,
-          "precip_mm": 0.0,
-          "wind_kmh": 7.4
-        }
+        "weather": {}
       }
     },
     {
@@ -9951,12 +9859,7 @@
         "close_odds_h": 7.5,
         "starters_announced": true,
         "injuries": [],
-        "weather": {
-          "city": "Cardiff",
-          "temp_c": 10.7,
-          "precip_mm": 0.0,
-          "wind_kmh": 14.8
-        }
+        "weather": {}
       }
     }
   ],
